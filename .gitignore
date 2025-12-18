@@ -1,0 +1,4 @@
+node_module
+.env
+localchefbazaar-f8bdd-firebase-adminsdk.json
+.vercel
