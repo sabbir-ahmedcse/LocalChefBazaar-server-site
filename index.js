@@ -640,20 +640,20 @@ async function run() {
     });
 
     // Get user reviews
-    app.get('/reviews/user/:email', async (req, res) => {
-      try {
-        const { email } = req.params;
-        const reviews = await reviewsCollection
-          .find({ userEmail: email })
-          .sort({ createdAt: -1 })
-          .toArray();
+    // app.get('/reviews/user/:email', async (req, res) => {
+    //   try {
+    //     const { email } = req.params;
+    //     const reviews = await reviewsCollection
+    //       .find({ userEmail: email })
+    //       .sort({ createdAt: -1 })
+    //       .toArray();
 
-        res.json(reviews);
-      } catch (error) {
-        console.error('Get User Reviews Error:', error);
-        res.status(500).json({ message: 'Failed to fetch user reviews' });
-      }
-    });
+    //     res.json(reviews);
+    //   } catch (error) {
+    //     console.error('Get User Reviews Error:', error);
+    //     res.status(500).json({ message: 'Failed to fetch user reviews' });
+    //   }
+    // });
 
     // Delete review
     app.delete('/reviews/:id', async (req, res) => {
